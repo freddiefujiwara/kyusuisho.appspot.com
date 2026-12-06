@@ -1,16 +1,23 @@
-給水所マップまとめ 携帯・スマフォからも利用可 
-http://kyusuisho.appspot.com
-の全ソースコードです
+Water supply map
 
-個人的メモです
-環境構築方法
--Google App Engine SDK for Python
+This repository has the full source code for http://kyusuisho.appspot.com.
+The map listed places to get water. It was made for mobile phones and
+smartphones.
+
+Historical setup notes
+
+These are the original setup steps. They use Google App Engine SDK for
+Python 1.4.2. The old download and deployment tools may no longer work.
+
 http://googleappengine.googlecode.com/files/google_appengine_1.4.2.zip
+
  $ unzip google_appengine_1.4.2.zip
  $ find google_appengine -type f | grep py$ | xargs chmod 755
  $ mv google_appengine /usr/share
  $ PATH=$PATH:/usr/share/google_appengine
  $ git clone git@github.com:zegenvs/kyusuisho.appspot.com.git kyusuisho
-更新方法
+
+Historical update steps
+
  $ vi kyusuisho/static/index.html
  $ appcfg.py update kyusuisho
